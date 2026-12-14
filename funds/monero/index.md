@@ -22,15 +22,15 @@ The MAGIC Monero Fund has a shop where you can support them by purchasing mercha
 ## Upcoming Dates
 
 
-The next election cycle will occur in December 2026 and January 2027.
+<!-- The next election cycle will occur in December 2026 and January 2027. -->
 
 
-<!-- * 5 December 2025: Committee and voter nominations open
-* 31 December 2025: Committee and voter nominations close
-* 6 January 2026: Voting opens
-* 20 January 2026: Voting closes
-* ~23 January 2026: Election results announced
-* 31 January 2026: Newly elected members join the committee -->
+* 13 December 2026: Committee and voter nominations open
+* 31 December 2026: Committee and voter nominations close
+* 6 January 2027: Voting opens
+* 20 January 2027: Voting closes
+* ~23 January 2027: Election results announced
+* 31 January 2027: Newly elected members join the committee
 
 
 ## Committee Candidates and Voter Nominations
